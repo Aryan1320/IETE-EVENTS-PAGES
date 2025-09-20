@@ -1,0 +1,16 @@
+/* Neon cyber background for events page */
+.events-section {
+  padding: 64px 2rem;
+  text-align: center;
+  background: linear-gradient(
+      180deg,
+      rgba(76, 201, 240, 0.12),
+      rgba(247, 37, 133, 0.12),
+      rgba(255, 107, 0, 0.1),
+      transparent
+    ),
+    var(--bg);
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
